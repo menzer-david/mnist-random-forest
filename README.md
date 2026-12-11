@@ -1,17 +1,13 @@
-# MNIST digit classifier — random forest
+# MNIST Random Forest
 
-## What it is
+A random forest that looks at handwritten digits (0 to 9) and guesses which digit each one is. It uses the MNIST dataset: 70,000 images, each 28x28 pixels. It gets 96.78% right on the 17,500 images held back for testing.
 
-A random forest model that reads handwritten digits (0–9) from the MNIST dataset (70,000 images), each stored as a row of 784 grayscale pixel values. **96.78% accuracy** (16,936/17,500 correct) on held-out validation data, plus a look at the digits it got wrong.
-
-## Why I built it
-
-I was watching the [3Blue1Brown deep learning series](https://www.youtube.com/watch?v=aircAruvnKk) and I realized that I could apply my knowledge of classical machine learning to the digit classification example he was using to explain neural networks. I wanted to test my skills and see how close I could get to the accuracy of a neural network.
+I made this after watching [3Blue1Brown's neural network videos](https://www.youtube.com/watch?v=aircAruvnKk), which use MNIST as their example. I wanted to see how close a classical model could get.
 
 ## How to run it
 
-Needs Python 3 with `scikit-learn`, `pandas`, and `matplotlib`. Open `MNIST-RandomForest.ipynb` in Jupyter and run all cells. The dataset downloads automatically on first run. Training takes a minute or two.
+1. Install the packages: `pip install scikit-learn pandas matplotlib jupyter`
+2. Open the notebook: `jupyter notebook MNIST-RandomForest.ipynb`
+3. Run all the cells. The first run downloads the dataset, and training takes a minute or two.
 
-## What I learned
-
-This project taught me how to persevere through challenges and apply what I learned from Kaggle to a real problem that I was interested in. I also learned how to show images and how to use classifier models and when to apply them because in the past I have only used regressor models. 
+At the end it prints the accuracy and shows a few digits it got wrong.
